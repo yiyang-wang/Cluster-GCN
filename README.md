@@ -1,3 +1,5 @@
+
+
 ClusterGCN
 ============================================
 [![Arxiv](https://img.shields.io/badge/ArXiv-1905.07953-orange.svg?color=blue&style=plastic)](https://arxiv.org/abs/1905.07953) [![codebeat badge](https://codebeat.co/badges/f7212651-50c6-40bd-9f4c-030ea56f43d3)](https://codebeat.co/projects/github-com-benedekrozemberczki-clustergcn-master)
@@ -92,7 +94,7 @@ The training of a ClusterGCN model is handled by the `src/main.py` script which 
   --cluster-number      INT     Number of clusters.            Default is 10. 
   --seed                INT     Random seed.                   Default is 42.
   --epochs              INT     Number of training epochs.     Default is 200.
-  --test-ratio          FLOAT   Training set ratio.            Default is 0.9.
+  --test-ratio          FLOAT   Test set ratio.                Default is 0.9.
   --learning-rate       FLOAT   Adam learning rate.            Default is 0.01.
   --dropout             FLOAT   Dropout rate value.            Default is 0.5.
   --layers              LST     Layer sizes.                   Default is [16, 16, 16]. 
